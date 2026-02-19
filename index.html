@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title>Plantilla Excel Pro - Control de Gastos</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript">
+        function importHotmart(){ 
+            var imported = document.createElement('script'); 
+            imported.src = 'https://static.hotmart.com/checkout/widget.min.js'; 
+            document.head.appendChild(imported); 
+            var link = document.createElement('link'); 
+            link.rel = 'stylesheet'; 
+            link.type = 'text/css'; 
+            link.href = 'https://static.hotmart.com/css/hotmart-fb.min.css'; 
+            document.head.appendChild(link);
+        } 
+        importHotmart(); 
+    </script>
+</head>
+<body class="bg-gray-50">
+
+    <div class="bg-indigo-900 text-white py-2 text-center font-bold text-sm sticky top-0 z-[60]">
+        🔥 OFERTA POR TIEMPO LIMITADO: <span id="timer" class="text-yellow-400">09:59</span>
+    </div>
+
+    <header class="bg-white shadow-md sticky top-[36px] z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">
+                <i class="fas fa-file-excel"></i> Excel<span>Pro</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-semibold text-gray-700">
+                <a href="#caracteristicas" class="hover:text-indigo-600 transition">Características</a>
+                <a href="#testimonios" class="hover:text-indigo-600 transition">Opiniones</a>
+                <a onclick="return false;" href="https://pay.hotmart.com/C100645973P?checkoutMode=2" class="hotmart-fb hotmart__button-checkout bg-indigo-600 text-white px-5 py-2 rounded-full text-sm">Comprar Ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-gradient text-white py-20 px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 animate-fade-in">
+                Toma el Control de tu Dinero <br><span class="text-yellow-400 text-3xl md:text-5xl">Sin ser experto en finanzas</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg mb-10 opacity-90">
+                La plantilla automatizada que organiza tus gastos, detecta ahorros y proyecta tu futuro financiero en segundos.
+            </p>
+            
+            <a onclick="return false;" 
+               href="https://pay.hotmart.com/C100645973P?checkoutMode=2" 
+               class="hotmart-fb hotmart__button-checkout btn-main-action"> 
+                DESCARGAR AHORA POR $4.99
+            </a>
+            <div class="mt-6 flex justify-center items-center gap-4 text-sm opacity-80">
+                <span><i class="fas fa-shield-alt"></i> Pago Seguro</span>
+                <span><i class="fas fa-bolt"></i> Acceso Instantáneo</span>
+            </div>
+        </section>
+
+        <section id="caracteristicas" class="container mx-auto py-20 px-6 reveal">
+            <h2 class="text-3xl font-bold text-center mb-16 text-indigo-900">¿Por qué esta plantilla es diferente?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition border-t-4 border-indigo-500">
+                    <div class="text-4xl mb-4 text-indigo-600"><i class="fas fa-chart-pie"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Gráficos Pro</h3>
+                    <p class="text-gray-600 text-sm">Visualiza tus gastos por categoría automáticamente. El Excel hace el dibujo por ti.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition border-t-4 border-green-500">
+                    <div class="text-4xl mb-4 text-green-600"><i class="fas fa-magic"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Automatización</h3>
+                    <p class="text-gray-600 text-sm">Ingresa el monto y la fecha. La plantilla se encarga de balancear tus cuentas.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition border-t-4 border-yellow-500">
+                    <div class="text-4xl mb-4 text-yellow-600"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Multi-dispositivo</h3>
+                    <p class="text-gray-600 text-sm">Úsala en tu PC, Mac o móvil. Compatible con todas las versiones modernas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="bg-gray-100 py-20 px-6 reveal">
+            <div class="container mx-auto max-w-5xl">
+                <h2 class="text-3xl font-bold text-center mb-16 text-indigo-900">Lo que dicen nuestros usuarios</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow italic relative">
+                        <i class="fas fa-quote-left text-indigo-200 text-4xl absolute top-4 left-4"></i>
+                        <p class="relative z-10 text-gray-700 mb-4 pt-6">"Increíble. Antes no sabía en qué gastaba. Con esta plantilla ahorré $200 el primer mes."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center font-bold text-indigo-600 text-xs">RL</div>
+                            <span class="font-bold text-sm">- Ricardo L.</span>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow italic relative">
+                        <i class="fas fa-quote-left text-indigo-200 text-4xl absolute top-4 left-4"></i>
+                        <p class="relative z-10 text-gray-700 mb-4 pt-6">"Súper estética y fácil de usar. Las macros funcionan de maravilla."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center font-bold text-green-600 text-xs">MG</div>
+                            <span class="font-bold text-sm">- Marta G.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-6 text-center reveal">
+            <div class="max-w-2xl mx-auto bg-white border-2 border-dashed border-indigo-300 p-10 rounded-3xl">
+                <h2 class="text-2xl font-bold mb-6">🎁 ¿Buscas un descuento adicional?</h2>
+                <button id="revealCouponBtn" class="bg-indigo-600 text-white px-8 py-3 rounded-full font-bold hover:bg-indigo-700 transition">Revelar Código</button>
+                <div id="couponDisplay" class="hidden animate-fade-in">
+                    <span id="couponCode" class="text-4xl font-black text-indigo-600 block mb-2">EXCELPRO20</span>
+                    <button id="copyCouponBtn" class="text-indigo-400 text-sm underline">Copiar código</button>
+                    <p id="copyMessage" class="text-green-500 text-xs mt-2 hidden">¡Copiado!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="sales-notification" class="fixed bottom-5 left-5 bg-white shadow-2xl rounded-xl p-4 flex items-center gap-4 transform translate-y-40 transition-all duration-500 z-50 border border-gray-100">
+        <div class="bg-green-500 text-white w-10 h-10 rounded-full flex items-center justify-center">
+            <i class="fas fa-check"></i>
+        </div>
+        <div>
+            <p class="text-xs font-bold text-gray-800" id="notif-name">Alguien compró la plantilla</p>
+            <p class="text-[10px] text-gray-400 uppercase tracking-widest">Hace 1 minuto</p>
+        </div>
+    </div>
+
+    <footer class="bg-indigo-900 text-white py-12 text-center text-sm">
+        <p class="opacity-60 mb-4">© 2026 ExcelPro. Todos los derechos reservados.</p>
+        <div class="flex justify-center gap-6 opacity-40">
+            <span>Privacidad</span>
+            <span>Términos</span>
+            <span>Soporte</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
